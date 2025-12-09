@@ -1,0 +1,28 @@
+/* Custom styles for premium colors and font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f9fafb; /* Light Background */
+}
+/* Color Definitions for easy reference */
+.color-navy {
+  background-color: #1e1b4b;
+} /* Dark Blue/Navy */
+.text-navy {
+  color: #1e1b4b;
+}
+.color-accent {
+  color: #f59e0b;
+} /* Vibrant Amber/Gold */
+.bg-accent {
+  background-color: #f59e0b;
+}
+.border-accent {
+  border-color: #f59e0b;
+}
+
+/* Ensure smooth scrolling for fixed header */
+html {
+  scroll-padding-top: 4rem;
+}
